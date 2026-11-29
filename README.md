@@ -29,6 +29,7 @@ This project is fully generated using [`gemini-cli`](https://github.com/google-g
 
 | Email | Date | Title | Debug | Release |
 |---|---|---|---|---|
+| achuith | 2026-11-28 | base: trace the scheduler-loop quarantine purge of ... | [🟥](./output/debug/808d505d06473f797f233cfbb3158939a3c52a3d.log) | [🟥](./output/release/808d505d06473f797f233cfbb3158939a3c52a3d.log) |
 | omerkatz | 2026-11-27 | [partition_alloc] Enable user space zero segment on... | [🟥](./output/debug/f8286b00b488509d0805dad98e8d0cacf83af009.log) | [🟥](./output/release/f8286b00b488509d0805dad98e8d0cacf83af009.log) |
 | fdoray | 2026-11-27 | [PA] Prefetch slots ahead of their release in SLQ f... | [🟥](./output/debug/2d3fbf09e395f8706451e05d2493919bbafc69e9.log) | [🟥](./output/release/2d3fbf09e395f8706451e05d2493919bbafc69e9.log) |
 | keishi | 2026-11-26 | Enforce PartitionRootLock and atomic raw_size on Sl... | [🟥](./output/debug/d74c139ba315c5982905f3916d00c89e01eaec11.log) | [🟥](./output/release/d74c139ba315c5982905f3916d00c89e01eaec11.log) |
