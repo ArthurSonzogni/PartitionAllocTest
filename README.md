@@ -29,6 +29,20 @@ This project is fully generated using [`gemini-cli`](https://github.com/google-g
 
 | Email | Date | Title | Debug | Release |
 |---|---|---|---|---|
+| thestig | 2026-11-30 | Remove "temporary" HWCAP2_* defines from cpu.cc | [🟥](./output/debug/1211a44230da8ec38b1148993f500bd99ce67db7.log) | [🟥](./output/release/1211a44230da8ec38b1148993f500bd99ce67db7.log) |
+| ellyjones | 2026-11-30 | partalloc: Remove unused bits functions | [🟥](./output/debug/2c462074ac3aaf2ac911949f170a4f170c126f0b.log) | [🟥](./output/release/2c462074ac3aaf2ac911949f170a4f170c126f0b.log) |
+| oka | 2026-11-30 | [PA] Expose IsWrappedPtrAliveForTesting | [🟥](./output/debug/f3e200abe9b6df92a233a16c49f9d07196c6ea78.log) | [🟥](./output/release/f3e200abe9b6df92a233a16c49f9d07196c6ea78.log) |
+| keishi | 2026-11-30 | Rebuild UntaggedSlotStart on UntaggedAddr and drop ... | [🟥](./output/debug/d226e2cef183d200ccea31baf99c92bbb385ff54.log) | [🟥](./output/release/d226e2cef183d200ccea31baf99c92bbb385ff54.log) |
+| tasak | 2026-11-30 | PA: Decouple SchedulerLoopQuarantine via Traits | [🟥](./output/debug/306120087e26eb222c34bd5c1a53caab8e64bc5d.log) | [🟥](./output/release/306120087e26eb222c34bd5c1a53caab8e64bc5d.log) |
+| jdapena | 2026-11-30 | Saturate the PartitionAlloc stats mallinfo() cannot... | [🟥](./output/debug/081cbb8589c2df76df8680e950122446d9a10b2e.log) | [🟥](./output/release/081cbb8589c2df76df8680e950122446d9a10b2e.log) |
+| keishi | 2026-11-30 | Reserve core pools as kInaccessibleWillBeTaggedLater | [🟥](./output/debug/2bbafc6c0402e9db36f73b0d42b71c1271be53e5.log) | [🟥](./output/release/2bbafc6c0402e9db36f73b0d42b71c1271be53e5.log) |
+| keishi | 2026-11-30 | Add kInaccessibleWillBeTaggedLater for Apple MTE | [🟥](./output/debug/14aeff0ac6c5d2c87e31d158906494cbc5e0d0e4.log) | [🟥](./output/release/14aeff0ac6c5d2c87e31d158906494cbc5e0d0e4.log) |
+| keishi | 2026-11-30 | Detect MTE on Apple platforms | [🟥](./output/debug/655b7de11da171edbc6156ef5e231d7144553419.log) | [🟥](./output/release/655b7de11da171edbc6156ef5e231d7144553419.log) |
+| keishi | 2026-11-30 | [PA] Preserve intended-leak root across realloc | [🟥](./output/debug/b5843f3f62d671ab0299ce27b65213651c3d6649.log) | [🟥](./output/release/b5843f3f62d671ab0299ce27b65213651c3d6649.log) |
+| keishi | 2026-11-30 | Add tagging::UntaggedAddr and document pointer tagging | [🟥](./output/debug/b1923f824a52cde247c93c0ed04bd28174a56cd7.log) | [🟥](./output/release/b1923f824a52cde247c93c0ed04bd28174a56cd7.log) |
+| mstensho | 2026-11-30 | [CodeHealth] Remove PartitionAllocStraightenLargerS... | [🟥](./output/debug/c46c0f61af918ec6d3a8116fbe1fda2c79dfb297.log) | [🟥](./output/release/c46c0f61af918ec6d3a8116fbe1fda2c79dfb297.log) |
+| mstensho | 2026-11-30 | [CodeHealth] Remove stale PartitionAllocSortSmaller... | [🟥](./output/debug/035579e48df43c2238431eff325ca1a111815a52.log) | [🟥](./output/release/035579e48df43c2238431eff325ca1a111815a52.log) |
+| keishi | 2026-11-30 | Check MTE region parameters and initialize SuspendT... | [🟥](./output/debug/e5dece1ebb38064b19eb09f2e506e72a2c97451a.log) | [🟥](./output/release/e5dece1ebb38064b19eb09f2e506e72a2c97451a.log) |
 | achuith | 2026-11-28 | base: trace the scheduler-loop quarantine purge of ... | [🟥](./output/debug/808d505d06473f797f233cfbb3158939a3c52a3d.log) | [🟥](./output/release/808d505d06473f797f233cfbb3158939a3c52a3d.log) |
 | omerkatz | 2026-11-27 | [partition_alloc] Enable user space zero segment on... | [🟥](./output/debug/f8286b00b488509d0805dad98e8d0cacf83af009.log) | [🟥](./output/release/f8286b00b488509d0805dad98e8d0cacf83af009.log) |
 | fdoray | 2026-11-27 | [PA] Prefetch slots ahead of their release in SLQ f... | [🟥](./output/debug/2d3fbf09e395f8706451e05d2493919bbafc69e9.log) | [🟥](./output/release/2d3fbf09e395f8706451e05d2493919bbafc69e9.log) |
