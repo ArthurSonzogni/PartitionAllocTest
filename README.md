@@ -29,6 +29,16 @@ This project is fully generated using [`gemini-cli`](https://github.com/google-g
 
 | Email | Date | Title | Debug | Release |
 |---|---|---|---|---|
+| mikt | 2026-12-02 | [PA] Remove unused SetCapacityInBytes and Partition... | [🟥](./output/debug/71c768e275010e65f9154541216b57c91f85afc8.log) | [🟥](./output/release/71c768e275010e65f9154541216b57c91f85afc8.log) |
+| mikt | 2026-12-02 | [PA] Remove SchedulerLoopQuarantineScanPolicyUpdater | [🟥](./output/debug/1e05327f4c075d671758e357bac6af6ac0e5bf9e.log) | [🟥](./output/release/1e05327f4c075d671758e357bac6af6ac0e5bf9e.log) |
+| fdoray | 2026-12-02 | [PA] Set the SLQ request bit only for slots held by... | [🟥](./output/debug/d68b4f12632c4745eb48ca5becbbceb96ea60133.log) | [🟥](./output/release/d68b4f12632c4745eb48ca5becbbceb96ea60133.log) |
+| mikt | 2026-12-02 | [PA] Inline SchedulerLoopQuarantineBranch::IsActive... | [🟥](./output/debug/81fecea919e524f5ac60ff2e0364bb75810a20d1.log) | [🟥](./output/release/81fecea919e524f5ac60ff2e0364bb75810a20d1.log) |
+| keishi | 2026-12-01 | Add Assign*TagToMemoryRange() and remove TagMemoryR... | [🟥](./output/debug/2619a801de2da510c10abf95cb85cc27f79a3251.log) | [🟥](./output/release/2619a801de2da510c10abf95cb85cc27f79a3251.log) |
+| keishi | 2026-12-01 | Gate PartitionRoot tagging on CPU::has_mte() and Sh... | [🟥](./output/debug/9e8adacf82ca64fe1f68a14698d5c61c3509a97e.log) | [🟥](./output/release/9e8adacf82ca64fe1f68a14698d5c61c3509a97e.log) |
+| keishi | 2026-12-01 | Require UntaggedAddr for ReservationOffsetTable and... | [🟥](./output/debug/1fa5538839525a9f7927baa7bac2e55188d37653.log) | [🟥](./output/release/1fa5538839525a9f7927baa7bac2e55188d37653.log) |
+| keishi | 2026-12-01 | Require UntaggedAddr in PartitionAddressSpace pool ... | [🟥](./output/debug/e34c7df542699d3b02062c6fe94d856c12ffa7da.log) | [🟥](./output/release/e34c7df542699d3b02062c6fe94d856c12ffa7da.log) |
+| keishi | 2026-12-01 | Support malloc_with_options in the Apple malloc zone | [🟥](./output/debug/5da8de154159bacdfe8b889b6f7df19c2b735809.log) | [🟥](./output/release/5da8de154159bacdfe8b889b6f7df19c2b735809.log) |
+| keishi | 2026-12-01 | Untag pointers in Apple malloc zone lookups | [🟥](./output/debug/3aab22c19dc7ad1decc120c78e99d022f15fdc56.log) | [🟥](./output/release/3aab22c19dc7ad1decc120c78e99d022f15fdc56.log) |
 | thestig | 2026-11-30 | Remove "temporary" HWCAP2_* defines from cpu.cc | [🟥](./output/debug/1211a44230da8ec38b1148993f500bd99ce67db7.log) | [🟥](./output/release/1211a44230da8ec38b1148993f500bd99ce67db7.log) |
 | ellyjones | 2026-11-30 | partalloc: Remove unused bits functions | [🟥](./output/debug/2c462074ac3aaf2ac911949f170a4f170c126f0b.log) | [🟥](./output/release/2c462074ac3aaf2ac911949f170a4f170c126f0b.log) |
 | oka | 2026-11-30 | [PA] Expose IsWrappedPtrAliveForTesting | [🟥](./output/debug/f3e200abe9b6df92a233a16c49f9d07196c6ea78.log) | [🟥](./output/release/f3e200abe9b6df92a233a16c49f9d07196c6ea78.log) |
