@@ -29,6 +29,13 @@ This project is fully generated using [`gemini-cli`](https://github.com/google-g
 
 | Email | Date | Title | Debug | Release |
 |---|---|---|---|---|
+| keishi | 2026-12-03 | Poison SlotStart top byte in x86-64 DCHECK builds | [🟥](./output/debug/e625d45d996d17471e66e93ad873cf8dc8f5e782.log) | [🟥](./output/release/e625d45d996d17471e66e93ad873cf8dc8f5e782.log) |
+| arthursonzogni | 2026-12-03 | Support transparent STL lookup by default for raw_p... | [🟥](./output/debug/f7ea317bdb094c46f7d15b66af0c180c07c5ff24.log) | [🟥](./output/release/f7ea317bdb094c46f7d15b66af0c180c07c5ff24.log) |
+| keishi | 2026-12-03 | Pipe MTE tags through PartitionAlloc alloc and free... | [🟥](./output/debug/53562d1d839ac047686b34d51eb8eb7c4a75c4a9.log) | [🟥](./output/release/53562d1d839ac047686b34d51eb8eb7c4a75c4a9.log) |
+| keishi | 2026-12-03 | Support memory tagging on Apple platforms | [🟥](./output/debug/27c53f524c45f18283ec3577b183e635402e36ee.log) | [🟥](./output/release/27c53f524c45f18283ec3577b183e635402e36ee.log) |
+| keishi | 2026-12-02 | Rename tag-load and slot tag-strip helpers to LoadT... | [🟥](./output/debug/1dcab64a601a1bd9a78bc917dd7e12bcdd42754d.log) | [🟥](./output/release/1dcab64a601a1bd9a78bc917dd7e12bcdd42754d.log) |
+| keishi | 2026-12-02 | Harden BRP quarantine state and slot metadata lookup | [🟥](./output/debug/5351286c4f14ff6229f1872daf8dd59067ab4a26.log) | [🟥](./output/release/5351286c4f14ff6229f1872daf8dd59067ab4a26.log) |
+| tasak | 2026-12-02 | Templatize SchedulerLoopQuarantineBranchTaskScope &... | [🟥](./output/debug/795edcc8ee2b54548ec60576da58e07d535abb9f.log) | [🟥](./output/release/795edcc8ee2b54548ec60576da58e07d535abb9f.log) |
 | mikt | 2026-12-02 | [PA] Remove unused SetCapacityInBytes and Partition... | [🟥](./output/debug/71c768e275010e65f9154541216b57c91f85afc8.log) | [🟥](./output/release/71c768e275010e65f9154541216b57c91f85afc8.log) |
 | mikt | 2026-12-02 | [PA] Remove SchedulerLoopQuarantineScanPolicyUpdater | [🟥](./output/debug/1e05327f4c075d671758e357bac6af6ac0e5bf9e.log) | [🟥](./output/release/1e05327f4c075d671758e357bac6af6ac0e5bf9e.log) |
 | fdoray | 2026-12-02 | [PA] Set the SLQ request bit only for slots held by... | [🟥](./output/debug/d68b4f12632c4745eb48ca5becbbceb96ea60133.log) | [🟥](./output/release/d68b4f12632c4745eb48ca5becbbceb96ea60133.log) |
