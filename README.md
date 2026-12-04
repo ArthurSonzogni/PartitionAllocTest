@@ -29,6 +29,8 @@ This project is fully generated using [`gemini-cli`](https://github.com/google-g
 
 | Email | Date | Title | Debug | Release |
 |---|---|---|---|---|
+| mikt | 2026-12-03 | [PA] Make thread-bound SLQ branch capacity-unlimited | [🟥](./output/debug/8a31bee1f727076df5ff1217675ef2e2cf708942.log) | [🟥](./output/release/8a31bee1f727076df5ff1217675ef2e2cf708942.log) |
+| keishi | 2026-12-03 | PartitionAlloc: Guard MTE death test with PA_USE_DE... | [🟥](./output/debug/3faf23bce8c1d7b5184250f78369bed0d6a89085.log) | [🟥](./output/release/3faf23bce8c1d7b5184250f78369bed0d6a89085.log) |
 | keishi | 2026-12-03 | Poison SlotStart top byte in x86-64 DCHECK builds | [🟥](./output/debug/e625d45d996d17471e66e93ad873cf8dc8f5e782.log) | [🟥](./output/release/e625d45d996d17471e66e93ad873cf8dc8f5e782.log) |
 | arthursonzogni | 2026-12-03 | Support transparent STL lookup by default for raw_p... | [🟥](./output/debug/f7ea317bdb094c46f7d15b66af0c180c07c5ff24.log) | [🟥](./output/release/f7ea317bdb094c46f7d15b66af0c180c07c5ff24.log) |
 | keishi | 2026-12-03 | Pipe MTE tags through PartitionAlloc alloc and free... | [🟥](./output/debug/53562d1d839ac047686b34d51eb8eb7c4a75c4a9.log) | [🟥](./output/release/53562d1d839ac047686b34d51eb8eb7c4a75c4a9.log) |
