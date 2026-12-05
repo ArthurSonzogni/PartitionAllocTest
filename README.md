@@ -29,6 +29,7 @@ This project is fully generated using [`gemini-cli`](https://github.com/google-g
 
 | Email | Date | Title | Debug | Release |
 |---|---|---|---|---|
+| keishi | 2026-12-04 | PartitionAlloc: Inline MTE tagging primitives behin... | [🟥](./output/debug/622e72c10c6803ac110900be7aafa925a1123838.log) | [🟥](./output/release/622e72c10c6803ac110900be7aafa925a1123838.log) |
 | mikt | 2026-12-03 | [PA] Make thread-bound SLQ branch capacity-unlimited | [🟥](./output/debug/8a31bee1f727076df5ff1217675ef2e2cf708942.log) | [🟥](./output/release/8a31bee1f727076df5ff1217675ef2e2cf708942.log) |
 | keishi | 2026-12-03 | PartitionAlloc: Guard MTE death test with PA_USE_DE... | [🟥](./output/debug/3faf23bce8c1d7b5184250f78369bed0d6a89085.log) | [🟥](./output/release/3faf23bce8c1d7b5184250f78369bed0d6a89085.log) |
 | keishi | 2026-12-03 | Poison SlotStart top byte in x86-64 DCHECK builds | [🟥](./output/debug/e625d45d996d17471e66e93ad873cf8dc8f5e782.log) | [🟥](./output/release/e625d45d996d17471e66e93ad873cf8dc8f5e782.log) |
