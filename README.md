@@ -29,6 +29,8 @@ This project is fully generated using [`gemini-cli`](https://github.com/google-g
 
 | Email | Date | Title | Debug | Release |
 |---|---|---|---|---|
+| keishi | 2026-12-08 | Make use_full_mte enable Apple MTE and iOS MTE enti... | [🟥](./output/debug/fcbecaef5c96a590d83996a306ac81d10280ef8e.log) | [🟥](./output/release/fcbecaef5c96a590d83996a306ac81d10280ef8e.log) |
+| keishi | 2026-12-08 | PartitionAlloc: Add memory_tagging.md design and AP... | [🟥](./output/debug/6cb2eb1162656e210b54c2c7cf5be1c42def5c04.log) | [🟥](./output/release/6cb2eb1162656e210b54c2c7cf5be1c42def5c04.log) |
 | mikt | 2026-12-06 | [PA] Optimize Windows static PartitionTls and 64B c... | [🟥](./output/debug/ca888b1d54c30ee86026a63bf617837fd4cd0340.log) | [🟥](./output/release/ca888b1d54c30ee86026a63bf617837fd4cd0340.log) |
 | mikt | 2026-12-06 | [PA] Shrink oversized SchedulerLoopQuarantine slots... | [🟥](./output/debug/e7c2b9f3546364b22fa7dd40e25a2e9ce42dd168.log) | [🟥](./output/release/e7c2b9f3546364b22fa7dd40e25a2e9ce42dd168.log) |
 | keishi | 2026-12-04 | PartitionAlloc: Inline MTE tagging primitives behin... | [🟥](./output/debug/622e72c10c6803ac110900be7aafa925a1123838.log) | [🟥](./output/release/622e72c10c6803ac110900be7aafa925a1123838.log) |
