@@ -29,6 +29,8 @@ This project is fully generated using [`gemini-cli`](https://github.com/google-g
 
 | Email | Date | Title | Debug | Release |
 |---|---|---|---|---|
+| gman | 2026-12-10 | [PA] Add DumpWithoutCrashing on high BRP refcount | [🟥](./output/debug/ed58a303f6ae9b109e1504879b6848bf06199696.log) | [🟥](./output/release/ed58a303f6ae9b109e1504879b6848bf06199696.log) |
+| mikt | 2026-12-09 | [PA] Add activate-lazily option and ActivateMiracle... | [🟥](./output/debug/e88cbbde82df6dda56fc20a399feac2113de38fc.log) | [🟥](./output/release/e88cbbde82df6dda56fc20a399feac2113de38fc.log) |
 | keishi | 2026-12-08 | Make use_full_mte enable Apple MTE and iOS MTE enti... | [🟥](./output/debug/fcbecaef5c96a590d83996a306ac81d10280ef8e.log) | [🟥](./output/release/fcbecaef5c96a590d83996a306ac81d10280ef8e.log) |
 | keishi | 2026-12-08 | PartitionAlloc: Add memory_tagging.md design and AP... | [🟥](./output/debug/6cb2eb1162656e210b54c2c7cf5be1c42def5c04.log) | [🟥](./output/release/6cb2eb1162656e210b54c2c7cf5be1c42def5c04.log) |
 | mikt | 2026-12-06 | [PA] Optimize Windows static PartitionTls and 64B c... | [🟥](./output/debug/ca888b1d54c30ee86026a63bf617837fd4cd0340.log) | [🟥](./output/release/ca888b1d54c30ee86026a63bf617837fd4cd0340.log) |
