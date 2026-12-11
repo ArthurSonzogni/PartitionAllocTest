@@ -29,6 +29,8 @@ This project is fully generated using [`gemini-cli`](https://github.com/google-g
 
 | Email | Date | Title | Debug | Release |
 |---|---|---|---|---|
+| gman | 2026-12-10 | [PA] Extract QuarantineCoordinator for quarantine l... | [🟥](./output/debug/acafe0ef85ac0f48c818d7477d0a9a9230db9b39.log) | [🟥](./output/release/acafe0ef85ac0f48c818d7477d0a9a9230db9b39.log) |
+| colibie | 2026-12-10 | Fix infinite stack unwinding loop in Android Collec... | [🟥](./output/debug/a5646791458ac7ef98c79fbd402beb7fc886a476.log) | [🟥](./output/release/a5646791458ac7ef98c79fbd402beb7fc886a476.log) |
 | gman | 2026-12-10 | [PA] Add DumpWithoutCrashing on high BRP refcount | [🟥](./output/debug/ed58a303f6ae9b109e1504879b6848bf06199696.log) | [🟥](./output/release/ed58a303f6ae9b109e1504879b6848bf06199696.log) |
 | mikt | 2026-12-09 | [PA] Add activate-lazily option and ActivateMiracle... | [🟥](./output/debug/e88cbbde82df6dda56fc20a399feac2113de38fc.log) | [🟥](./output/release/e88cbbde82df6dda56fc20a399feac2113de38fc.log) |
 | keishi | 2026-12-08 | Make use_full_mte enable Apple MTE and iOS MTE enti... | [🟥](./output/debug/fcbecaef5c96a590d83996a306ac81d10280ef8e.log) | [🟥](./output/release/fcbecaef5c96a590d83996a306ac81d10280ef8e.log) |
