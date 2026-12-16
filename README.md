@@ -29,6 +29,7 @@ This project is fully generated using [`gemini-cli`](https://github.com/google-g
 
 | Email | Date | Title | Debug | Release |
 |---|---|---|---|---|
+| mikt | 2026-12-15 | [PA] Use fast Bionic TLS slot on Android | [🟥](./output/debug/7a6f2bcffe51300576410d7e70267e2321508f06.log) | [🟥](./output/release/7a6f2bcffe51300576410d7e70267e2321508f06.log) |
 | gman | 2026-12-10 | [PA] Extract QuarantineCoordinator for quarantine l... | [🟥](./output/debug/acafe0ef85ac0f48c818d7477d0a9a9230db9b39.log) | [🟥](./output/release/acafe0ef85ac0f48c818d7477d0a9a9230db9b39.log) |
 | colibie | 2026-12-10 | Fix infinite stack unwinding loop in Android Collec... | [🟥](./output/debug/a5646791458ac7ef98c79fbd402beb7fc886a476.log) | [🟥](./output/release/a5646791458ac7ef98c79fbd402beb7fc886a476.log) |
 | gman | 2026-12-10 | [PA] Add DumpWithoutCrashing on high BRP refcount | [🟥](./output/debug/ed58a303f6ae9b109e1504879b6848bf06199696.log) | [🟥](./output/release/ed58a303f6ae9b109e1504879b6848bf06199696.log) |
