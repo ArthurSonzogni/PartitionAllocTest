@@ -29,6 +29,8 @@ This project is fully generated using [`gemini-cli`](https://github.com/google-g
 
 | Email | Date | Title | Debug | Release |
 |---|---|---|---|---|
+| tasak | 2026-12-16 | Introduce HookableSchedulerLoopQuarantineBranch | [🟥](./output/debug/4eb03629e536864fc7701733a4f2dd910f3445c8.log) | [🟥](./output/release/4eb03629e536864fc7701733a4f2dd910f3445c8.log) |
+| wez | 2026-12-16 | [pa] Remove InitConfigurablePool forwarding overload | [🟥](./output/debug/b5f000d1229da33320461567a9d64e097ac211dc.log) | [🟥](./output/release/b5f000d1229da33320461567a9d64e097ac211dc.log) |
 | mikt | 2026-12-15 | [PA] Use fast Bionic TLS slot on Android | [🟥](./output/debug/7a6f2bcffe51300576410d7e70267e2321508f06.log) | [🟥](./output/release/7a6f2bcffe51300576410d7e70267e2321508f06.log) |
 | gman | 2026-12-10 | [PA] Extract QuarantineCoordinator for quarantine l... | [🟥](./output/debug/acafe0ef85ac0f48c818d7477d0a9a9230db9b39.log) | [🟥](./output/release/acafe0ef85ac0f48c818d7477d0a9a9230db9b39.log) |
 | colibie | 2026-12-10 | Fix infinite stack unwinding loop in Android Collec... | [🟥](./output/debug/a5646791458ac7ef98c79fbd402beb7fc886a476.log) | [🟥](./output/release/a5646791458ac7ef98c79fbd402beb7fc886a476.log) |
