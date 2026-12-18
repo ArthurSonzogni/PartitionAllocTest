@@ -29,6 +29,8 @@ This project is fully generated using [`gemini-cli`](https://github.com/google-g
 
 | Email | Date | Title | Debug | Release |
 |---|---|---|---|---|
+| thakis | 2026-12-17 | build: Pass more flags without /clang: to clang-cl | [🟥](./output/debug/d193c3b275152a7b330d80726aad8b831d1666aa.log) | [🟥](./output/release/d193c3b275152a7b330d80726aad8b831d1666aa.log) |
+| mikt | 2026-12-17 | Remove IPC-only task filter from SchedulerLoopQuara... | [🟥](./output/debug/7882929898ab28da5efcdf01d7af421c695955a6.log) | [🟥](./output/release/7882929898ab28da5efcdf01d7af421c695955a6.log) |
 | tasak | 2026-12-16 | Introduce HookableSchedulerLoopQuarantineBranch | [🟥](./output/debug/4eb03629e536864fc7701733a4f2dd910f3445c8.log) | [🟥](./output/release/4eb03629e536864fc7701733a4f2dd910f3445c8.log) |
 | wez | 2026-12-16 | [pa] Remove InitConfigurablePool forwarding overload | [🟥](./output/debug/b5f000d1229da33320461567a9d64e097ac211dc.log) | [🟥](./output/release/b5f000d1229da33320461567a9d64e097ac211dc.log) |
 | mikt | 2026-12-15 | [PA] Use fast Bionic TLS slot on Android | [🟥](./output/debug/7a6f2bcffe51300576410d7e70267e2321508f06.log) | [🟥](./output/release/7a6f2bcffe51300576410d7e70267e2321508f06.log) |
