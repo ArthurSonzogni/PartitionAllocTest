@@ -29,6 +29,10 @@ This project is fully generated using [`gemini-cli`](https://github.com/google-g
 
 | Email | Date | Title | Debug | Release |
 |---|---|---|---|---|
+| dcheng | 2026-12-18 | Default operator== in //base/allocator/partition_al... | [🟥](./output/debug/5ef60e8dfcace7e80a29e1eb8191a439dbe782e9.log) | [🟥](./output/release/5ef60e8dfcace7e80a29e1eb8191a439dbe782e9.log) |
+| nuskos | 2026-12-18 | [PA] Remove BRP double-free and corruption crash su... | [🟥](./output/debug/f77b7d7ffc783bb3d3e852c3317db7a15e420401.log) | [🟥](./output/release/f77b7d7ffc783bb3d3e852c3317db7a15e420401.log) |
+| kdlee | 2026-12-17 | Revert "PA: Expose shim "good size" function" | [🟥](./output/debug/5331894c5a917faf3d8a499636a1703144299f16.log) | [🟥](./output/release/5331894c5a917faf3d8a499636a1703144299f16.log) |
+| kdlee | 2026-12-17 | PA: Expose shim "good size" function | [🟥](./output/debug/93ebb8f8c8ec1b9412334dc94cab751304bfa969.log) | [🟥](./output/release/93ebb8f8c8ec1b9412334dc94cab751304bfa969.log) |
 | thakis | 2026-12-17 | build: Pass more flags without /clang: to clang-cl | [🟥](./output/debug/d193c3b275152a7b330d80726aad8b831d1666aa.log) | [🟥](./output/release/d193c3b275152a7b330d80726aad8b831d1666aa.log) |
 | mikt | 2026-12-17 | Remove IPC-only task filter from SchedulerLoopQuara... | [🟥](./output/debug/7882929898ab28da5efcdf01d7af421c695955a6.log) | [🟥](./output/release/7882929898ab28da5efcdf01d7af421c695955a6.log) |
 | tasak | 2026-12-16 | Introduce HookableSchedulerLoopQuarantineBranch | [🟥](./output/debug/4eb03629e536864fc7701733a4f2dd910f3445c8.log) | [🟥](./output/release/4eb03629e536864fc7701733a4f2dd910f3445c8.log) |
