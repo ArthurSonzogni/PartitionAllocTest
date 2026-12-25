@@ -29,6 +29,7 @@ This project is fully generated using [`gemini-cli`](https://github.com/google-g
 
 | Email | Date | Title | Debug | Release |
 |---|---|---|---|---|
+| mikt | 2026-12-24 | PartitionAlloc: Outline cold slow paths in Schedule... | [🟥](./output/debug/be6466f88c24fcc7f55c293e343f61d32d11bca3.log) | [🟥](./output/release/be6466f88c24fcc7f55c293e343f61d32d11bca3.log) |
 | keishi | 2026-12-23 | MiraclePtr: Remove UnprotectedInRelease trait and G... | [🟥](./output/debug/6e4b39a9b6284db1ebe7a6476d2bd038115ccaeb.log) | [🟥](./output/release/6e4b39a9b6284db1ebe7a6476d2bd038115ccaeb.log) |
 | kdlee | 2026-12-22 | Reland "PA: Expose shim "good size" function" | [🟥](./output/debug/8ad6c69bb005e64c164eb7f4cf7934e15604ccea.log) | [🟥](./output/release/8ad6c69bb005e64c164eb7f4cf7934e15604ccea.log) |
 | kdlee | 2026-12-22 | PA: Crash on overflow in `AdjustSizeForExtrasAdd()` | [🟥](./output/debug/868890bb47e7afe200c5f56b63a315b8acdf2d48.log) | [🟥](./output/release/868890bb47e7afe200c5f56b63a315b8acdf2d48.log) |
