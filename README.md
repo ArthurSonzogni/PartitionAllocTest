@@ -29,6 +29,8 @@ This project is fully generated using [`gemini-cli`](https://github.com/google-g
 
 | Email | Date | Title | Debug | Release |
 |---|---|---|---|---|
+| keishi | 2026-12-25 | [PA] Use old_root for direct-map in-place Realloc()... | [🟥](./output/debug/4098f5b5191d9b34a24f80c64760fb0f2968f0c9.log) | [🟥](./output/release/4098f5b5191d9b34a24f80c64760fb0f2968f0c9.log) |
+| keishi | 2026-12-25 | PartitionAlloc: Use ST2G and DC GVA for bulk MTE me... | [🟥](./output/debug/c3d12056508fb58ae60b82b021f6734edd1cfba2.log) | [🟥](./output/release/c3d12056508fb58ae60b82b021f6734edd1cfba2.log) |
 | mikt | 2026-12-24 | PartitionAlloc: Outline cold slow paths in Schedule... | [🟥](./output/debug/be6466f88c24fcc7f55c293e343f61d32d11bca3.log) | [🟥](./output/release/be6466f88c24fcc7f55c293e343f61d32d11bca3.log) |
 | keishi | 2026-12-23 | MiraclePtr: Remove UnprotectedInRelease trait and G... | [🟥](./output/debug/6e4b39a9b6284db1ebe7a6476d2bd038115ccaeb.log) | [🟥](./output/release/6e4b39a9b6284db1ebe7a6476d2bd038115ccaeb.log) |
 | kdlee | 2026-12-22 | Reland "PA: Expose shim "good size" function" | [🟥](./output/debug/8ad6c69bb005e64c164eb7f4cf7934e15604ccea.log) | [🟥](./output/release/8ad6c69bb005e64c164eb7f4cf7934e15604ccea.log) |
